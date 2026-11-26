@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <title>Рекурсия · 9 класс</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="trace.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#lesson">К содержанию</a>
+<header class="topbar"><a class="brand" href="#task-1"><span class="brand-mark">↳</span><span>РЕКУРСИЯ<span class="brand-sub">Практикум по C++</span></span></a><div class="top-meta">9 класс <span>·</span> 15 задач</div><button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="sidebar">Задачи ☰</button><a href="#guide" class="help-link">Как заниматься ↗</a></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Список задач"><div class="nav-heading"><span>Маршрут обучения</span><strong id="progressText">0 / 15</strong></div><div class="progress-track"><div id="progressFill"></div></div><label class="search-label" for="search">Найти задачу</label><input type="search" id="search" placeholder="Название или номер"><label class="sr-only" for="levelFilter">Сложность</label><select id="levelFilter"><option value="">Все уровни</option><option>лёгкая</option><option>средняя</option><option>выше среднего</option><option>сложная</option><option>очень сложная</option></select><nav id="taskList"></nav><div class="sidebar-note">От одной ветки —<br>к перебору вариантов.<p>Откройте строку кода, затем посмотрите, как она работает на примере.</p></div></aside>
+<main id="lesson" tabindex="-1"><div id="taskRoot"></div><footer><span>Рекурсия · C++ · 9 класс</span><a href="#guide">Вернуться к памятке ↑</a></footer></main>
+</div>
+<dialog id="guideDialog"><button id="closeGuide" class="close-dialog" aria-label="Закрыть памятку">×</button><p class="eyebrow">Короткая памятка</p><h2>Один вызов —<br>одна маленькая задача</h2><ol class="guide-steps"><li><strong>Прочитайте условие.</strong> Сначала получите ответ на маленьком примере вручную.</li><li><strong>Найдите базовый случай.</strong> Когда функция может ответить сразу, без нового вызова?</li><li><strong>Проверьте уменьшение задачи.</strong> Что меняется при каждом рекурсивном вызове?</li><li><strong>Нажимайте строки кода.</strong> Пояснение появляется прямо под выбранной строкой.</li><li><strong>Пройдите визуализацию.</strong> «Вперёд» показывает один вызов, выбор или возврат. «Назад» возвращает предыдущее состояние.</li><li><strong>Напишите решение сами.</strong> Скачайте код только для сверки и запустите его в своём C++ компиляторе.</li></ol><p>Вызов ждёт, пока вложенный вызов вернёт число. Самые глубокие вызовы завершаются первыми — как последняя книга, положенная в стопку.</p><p>Визуализация исполняет шаги алгоритма на JavaScript. Она показывает работу решения, но не компилирует C++.</p></dialog>
+<noscript>Для пояснений и визуализаций включите JavaScript в браузере.</noscript>
+</body>
+</html>
